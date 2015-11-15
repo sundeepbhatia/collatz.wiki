@@ -22,4 +22,7 @@ The list of programming languages will include at least the following:
 * Scheme
 
 # References
-[Collatz] (https://en.wikipedia.org/wiki/Collatz_conjecture)
+[Collate on Wikipedia] (https://en.wikipedia.org/wiki/Collatz_conjecture)
+
+## Visualizations
+![xkcd Collatz Conjecture](http://imgs.xkcd.com/comics/collatz_conjecture.png)
