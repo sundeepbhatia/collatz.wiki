@@ -2,7 +2,10 @@ Welcome to the _collatz_ wiki!
 
 # Goals
 The intent of _collatz_ is to study the **Collatz Sequence** in detail.
-The initial code is being written in Scala, but, the intent is to provide the functionality in as many programming languages as possible. The list of programming languages will include at least the following:
+The initial code is being written in Scala, but, the intent is to provide the functionality in as many programming languages as possible.
+
+## Languages
+The list of programming languages will include at least the following:
 * C/C++
 * Clojure
 * C#
@@ -17,3 +20,6 @@ The initial code is being written in Scala, but, the intent is to provide the fu
 * Perl
 * Scala
 * Scheme
+
+# References
+[Collatz] (https://en.wikipedia.org/wiki/Collatz_conjecture)
